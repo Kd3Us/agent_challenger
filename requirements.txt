@@ -1,0 +1,26 @@
+# =====================================================
+# DÉPENDANCES PYTHON - AGENT CHALLENGER
+# Version optimisée pour Streamlit Cloud
+# =====================================================
+
+# Interface Streamlit
+streamlit==1.29.0
+
+# Base de données - PG8000 au lieu de psycopg2
+pg8000==1.30.3
+
+# Manipulation de données
+pandas==2.1.4
+numpy==1.26.2
+
+# Visualisations
+plotly==5.18.0
+
+# API & HTTP
+requests==2.31.0
+
+# Configuration
+pyyaml==6.0.1
+
+# Utilitaires
+python-dateutil==2.8.2
